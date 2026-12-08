@@ -1,9 +1,5 @@
 # WR Lecture 7 — Web Crawling
 
-**Course:** Information Web Retrieval and Analytics
-**Lecturer:** DORN Dawin · **Date:** December 1, 2026
-**Sources:** `Lecture 7 Web Crawling.pptx` + `crawling_deep_dive_khmer.html` (CS3245 deep dive, Khmer slides)
-
 ---
 
 ## 1. What is Web Crawling?
